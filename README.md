@@ -6,6 +6,10 @@
 
 Built by **The IImagined Collective** for supreme email management and legendary user experiences.
 
+<a href="https://glama.ai/mcp/servers/@anyrxo/protonmail-pro-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@anyrxo/protonmail-pro-mcp/badge" alt="ProtonMail Pro MCP server" />
+</a>
+
 ## ✨ Features - Beyond Ordinary Email Management
 
 ### 📧 **Advanced Email Sending (SMTP)**
